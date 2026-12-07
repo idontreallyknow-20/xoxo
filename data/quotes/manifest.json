@@ -1,10 +1,10 @@
 {
  "basis": "adjusted daily closes as yfinance returns them (auto_adjust=True)",
- "first": "2025-03-06",
- "last": "2026-12-04",
+ "first": "2025-03-07",
+ "last": "2026-12-07",
  "missing": [],
  "n_tickers": 1509,
- "pulled_at": "2026-12-05T03:47:09+00:00",
+ "pulled_at": "2026-12-07T23:58:12+00:00",
  "requested": 1509,
  "sessions": 450,
  "source": "yfinance via an.prices.PriceClient (auto_adjust=True)"
