@@ -4,7 +4,7 @@
  "last": "2026-12-10",
  "missing": [],
  "n_tickers": 1509,
- "pulled_at": "2026-12-11T03:43:47+00:00",
+ "pulled_at": "2026-12-11T11:44:57+00:00",
  "requested": 1509,
  "sessions": 450,
  "source": "yfinance via an.prices.PriceClient (auto_adjust=True)"
